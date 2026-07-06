@@ -98,9 +98,10 @@ This project demonstrates:
 - Machine Learning Forecasting
 - Deployment using Streamlit
 
-👤 Author
-  Sandhiya Shree
+## 👤 Author
 
-      Portfolio: https://sandhiya-data-portfolio.my.canva.site/
-      GitHub: https://github.com/sandhiyashreesandhiya2006-droid
+**Sandhiya Shree**
+
+- 🌐 Portfolio: https://sandhiya-data-portfolio.my.canva.site/
+- 💻 GitHub: https://github.com/sandhiyashreesandhiya2006-droid
  
