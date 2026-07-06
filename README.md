@@ -97,4 +97,10 @@ This project demonstrates:
 - Business Intelligence Concepts
 - Machine Learning Forecasting
 - Deployment using Streamlit
+
+👤 Author
+  Sandhiya Shree
+
+      Portfolio: https://sandhiya-data-portfolio.my.canva.site/
+      GitHub: https://github.com/sandhiyashreesandhiya2006-droid
  
