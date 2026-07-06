@@ -104,4 +104,9 @@ This project demonstrates:
 
 - 🌐 Portfolio: https://sandhiya-data-portfolio.my.canva.site/
 - 💻 GitHub: https://github.com/sandhiyashreesandhiya2006-droid
+
+## 🌐 Live Demo
+
+🔗 https://ml-s-dashboard-sandhiya.streamlit.app/
+
  
